@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Order a Formulation Sample | Jobe Biolab</title>
-  <meta name="description" content="Order a 3 oz sample of the Jobe Biolab Mineral SPF 50 base formulation to evaluate before placing a private-label run. $20 flat, US shipping only.">
+  <meta name="description" content="Order a 3 oz sample of the Jobe Biolab Mineral SPF 50 base formulation to evaluate before placing a private-label run. $28 total, US shipping only.">
   <link rel="canonical" href="https://jobebiolab.com/samples/">
   <meta property="og:title" content="Order a Formulation Sample | Jobe Biolab">
   <meta property="og:description" content="Evaluate the Mineral SPF 50 base formulation before committing to a private-label run.">
@@ -12,7 +12,6 @@
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="/assets/style.css">
   <style>
-    /* Order layout: fields beside a summary panel that stays in view. */
     .order-layout { display: grid; grid-template-columns: 1fr 340px; gap: 3rem; align-items: start; }
     @media (max-width: 900px) { .order-layout { grid-template-columns: 1fr; gap: 2.5rem; } }
 
@@ -35,7 +34,6 @@
     .os-total-value { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.6rem; color: #1C1C1A; line-height: 1; }
     .os-meta { font-size: 0.75rem; color: #6B6B68; line-height: 1.6; margin-top: 1rem; }
 
-    /* Sample preview: image beside the evaluation spec card. */
     .sample-preview { display: grid; grid-template-columns: 1fr 1.1fr; gap: 3rem; align-items: center; }
     @media (max-width: 900px) { .sample-preview { grid-template-columns: 1fr; gap: 2rem; } }
     .sample-preview figure { margin: 0; text-align: center; }
@@ -53,7 +51,7 @@
       <span class="eyebrow">Formulation Samples</span>
       <h1 style="max-width:18ch;margin:1rem 0 1.25rem;">Evaluate the formulation <em style="font-style:italic;color:#2D4A3E;">before you commit.</em></h1>
       <p style="color:#6B6B68;max-width:58ch;">Order a sample of the Mineral SPF 50 base to assess texture, finish, and wear on your own team before placing a private-label run.</p>
-      <p style="font-size:0.78rem;color:#C8B99A;margin-top:0.75rem;">$20 flat. United States shipping only. One sample per order.</p>
+      <p style="font-size:0.78rem;color:#C8B99A;margin-top:0.75rem;">$28 total, shipping included. United States shipping only.</p>
     </div>
   </section>
 
@@ -93,6 +91,10 @@
               <span class="spec-val">17.5% zinc oxide</span>
             </div>
             <div class="spec-row">
+              <span class="spec-key">Unit price</span>
+              <span class="spec-val">$18.95, matches 250–499 unit production rate</span>
+            </div>
+            <div class="spec-row">
               <span class="spec-key">Documentation</span>
               <span class="spec-val">Full INCI list and formulation spec sheet</span>
             </div>
@@ -116,7 +118,7 @@
       <h2 style="margin:1rem 0 1.75rem;max-width:20ch;">A spec sheet only tells you so much.</h2>
       <p style="color:#6B6B68;">Most brands want the base in hand before they order it. Texture, finish, and how a mineral formula wears across a range of skin tones are difficult to judge from documentation alone.</p>
       <p style="color:#6B6B68;">A sample puts the current production formula in front of your team, typically within a week of order. What you evaluate is what fills a private-label run, minus your branding.</p>
-      <p style="color:#6B6B68;">If the base fits your standards, the inquiry process picks up from there. If it does not, you have spent twenty dollars rather than a production minimum.</p>
+      <p style="color:#6B6B68;">The sample is priced at the same per-unit rate as a 250 to 499 unit production run — what you pay for one sample is what you would pay per unit on your first order.</p>
     </div>
   </section>
 
@@ -198,10 +200,11 @@
           <p class="os-title">Mineral SPF 50 Cream</p>
           <p class="os-sub">Formulation sample, 3 oz / 89 mL</p>
 
-          <div class="os-row"><span>Sample, shipping included</span><span>$20.00</span></div>
+          <div class="os-row"><span>Sample</span><span>$18.95</span></div>
+          <div class="os-row"><span>Shipping, USPS tracked</span><span>$9.05</span></div>
           <div class="os-total">
             <span class="os-total-label">Total</span>
-            <span class="os-total-value">$20.00</span>
+            <span class="os-total-value">$28.00</span>
           </div>
 
           <div class="form-consent" style="margin-top:1.5rem;">
@@ -211,7 +214,7 @@
 
           <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center;padding:1rem 1.5rem;font-size:0.8rem;margin-top:1.25rem;">Continue to Checkout</button>
 
-          <p class="os-meta">Ships within 5 business days. Shipping address collected at checkout. One sample per order.</p>
+          <p class="os-meta">Ships within 5 business days. Shipping address collected at checkout. Need multiple samples? Adjust the quantity at checkout.</p>
         </aside>
 
         </div>
@@ -223,7 +226,6 @@
   <footer id="site-footer"></footer>
   <script src="/assets/config.js"></script>
   <script>
-    /* Soft advisory only — free-mail domains are noted, never blocked. */
     (function () {
       var FREE_MAIL = [
         "gmail.com", "yahoo.com", "outlook.com", "hotmail.com",
@@ -246,17 +248,12 @@
       });
     })();
 
-    /* Submit to Formspree in the background and handle the redirect here.
-       Formspree's dashboard redirect is per-form, and this form shares its
-       endpoint with the contact form, so the redirect cannot be set there
-       without sending contact submissions to the checkout page too.
-       If anything fails, fall back to a normal submit so nothing is lost. */
     (function () {
       var form = document.getElementById("sample-form");
       if (!form || !window.fetch) return;
 
       form.addEventListener("submit", function (e) {
-        if (!form.checkValidity()) return;   // let the browser show its own messages
+        if (!form.checkValidity()) return;
         e.preventDefault();
 
         var btn = form.querySelector("button[type=submit]");
@@ -275,7 +272,7 @@
           }
         }).catch(function () {
           if (btn) { btn.disabled = false; btn.textContent = label; }
-          form.submit();                     // plain POST, no listener, no loop
+          form.submit();
         });
       });
     })();
