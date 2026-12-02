@@ -25,6 +25,15 @@
   }
   </script>
   <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .pricing-table-mini { width: 100%; max-width: 680px; border-collapse: collapse; margin: 3rem auto 0; }
+    .pricing-table-mini thead { background: #1C1C1A; color: #FAFAF7; }
+    .pricing-table-mini th { padding: 0.9rem 1.5rem; text-align: left; font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; }
+    .pricing-table-mini th:last-child { text-align: right; }
+    .pricing-table-mini td { padding: 0.9rem 1.5rem; border-bottom: 1px solid #E8E3DA; font-size: 0.92rem; color: #1C1C1A; background: #FAFAF7; }
+    .pricing-table-mini td:last-child { text-align: right; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.05rem; }
+    .pricing-table-mini tr:last-child td { border-bottom: none; }
+  </style>
 </head>
 <body>
 
@@ -47,7 +56,7 @@
           <a href="/contact/" class="btn btn--primary">Start Your Inquiry</a>
           <a href="/sun-care/" class="btn btn--outline">Explore Sun Care</a>
         </div>
-        <p style="font-size:0.85rem;color:#6B6B68;margin-top:1.25rem;">Or <a href="/samples/" style="color:#2D4A3E;text-decoration:underline;text-underline-offset:3px;">order a $20 formulation sample</a> &rarr;</p>
+        <p style="font-size:0.85rem;color:#6B6B68;margin-top:1.25rem;">Or <a href="/samples/" style="color:#2D4A3E;text-decoration:underline;text-underline-offset:3px;">order a $28 formulation sample</a> &rarr;</p>
       </div>
       <aside class="hero-meta" aria-label="Key details">
         <div>
@@ -169,6 +178,10 @@
               <span class="spec-val">Evaluated across a range of skin tones</span>
             </div>
             <div class="spec-row">
+              <span class="spec-key">Fill size</span>
+              <span class="spec-val">3 oz / 89 mL</span>
+            </div>
+            <div class="spec-row">
               <span class="spec-key">Starting MOQ</span>
               <span class="spec-val">250 units</span>
             </div>
@@ -177,17 +190,42 @@
               <span class="spec-val">United States</span>
             </div>
             <div class="spec-row">
-              <span class="spec-key">Pricing</span>
-              <span class="spec-val">Confirmed during inquiry</span>
+              <span class="spec-key">Unit price</span>
+              <span class="spec-val">From $18.95, volume tiered</span>
             </div>
           </div>
           <div class="product-card-footer">
-            Availability, packaging, claims, and pricing are confirmed during the inquiry process. Specifications above refer to the current featured product.
+            Availability, packaging, and claims are confirmed during the inquiry process. Specifications above refer to the current featured product.
           </div>
         </div>
       </div>
 
-      <div class="mt-4">
+      <!-- VOLUME PRICING TABLE (mini) -->
+      <div style="text-align:center;margin-top:4rem;">
+        <span class="eyebrow">Volume pricing</span>
+        <h3 style="margin:1rem 0 0.5rem;font-size:1.3rem;">3 oz / 89 mL · Price per unit</h3>
+        <p style="color:#6B6B68;font-size:0.9rem;margin-bottom:0;">Starting quantity: 250 units</p>
+
+        <table class="pricing-table-mini">
+          <thead>
+            <tr>
+              <th>Order quantity</th>
+              <th>Price per unit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>250–499</td><td>$18.95</td></tr>
+            <tr><td>500–999</td><td>$17.95</td></tr>
+            <tr><td>1,000–2,499</td><td>$16.95</td></tr>
+            <tr><td>2,500–4,999</td><td>$15.95</td></tr>
+            <tr><td>5,000+</td><td>Custom quote</td></tr>
+          </tbody>
+        </table>
+
+        <p style="font-size:0.78rem;color:#C8B99A;margin-top:1.5rem;">Label application included. Shipping calculated by order quantity and destination.</p>
+      </div>
+
+      <div class="mt-4" style="margin-top:3rem;">
         <a href="/sun-care/" class="btn btn--outline">Full Product Details</a>
       </div>
     </div>
@@ -226,7 +264,7 @@
         <div class="process-step">
           <p class="step-num">02</p>
           <p class="step-title">Review the product</p>
-          <p class="step-desc">We provide current product details, customization options, pricing, and requirements.</p>
+          <p class="step-desc">We confirm current product details, customization options, and requirements for your brand.</p>
         </div>
         <div class="process-step">
           <p class="step-num">03</p>
