@@ -34,6 +34,13 @@
     .os-total-label { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: #6B6B68; }
     .os-total-value { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.6rem; color: #1C1C1A; line-height: 1; }
     .os-meta { font-size: 0.75rem; color: #6B6B68; line-height: 1.6; margin-top: 1rem; }
+
+    /* Sample preview: image beside the evaluation spec card. */
+    .sample-preview { display: grid; grid-template-columns: 1fr 1.1fr; gap: 3rem; align-items: center; }
+    @media (max-width: 900px) { .sample-preview { grid-template-columns: 1fr; gap: 2rem; } }
+    .sample-preview figure { margin: 0; text-align: center; }
+    .sample-preview img { width: 100%; height: auto; display: block; max-width: 420px; margin: 0 auto; }
+    .sample-preview figcaption { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 0.95rem; color: #6B6B68; margin-top: 1rem; letter-spacing: 0.01em; }
   </style>
 </head>
 <body>
@@ -53,35 +60,50 @@
   <!-- WHAT YOU RECEIVE -->
   <section style="padding:2rem 0 4rem;">
     <div class="wrap">
-      <div class="product-card">
-        <div class="product-card-header">
-          <span class="eyebrow">Evaluation Sample</span>
-          <h3>Mineral SPF 50 Cream</h3>
-        </div>
-        <div class="product-card-body">
-          <div class="spec-row">
-            <span class="spec-key">Fill size</span>
-            <span class="spec-val">1 oz / 30 mL</span>
+      <div class="sample-preview">
+        <figure>
+          <img
+            src="/assets/images/spf50-mockup.jpg"
+            alt="Private-label SPF 50 mineral sunscreen bottle shown with a placeholder brand label"
+            width="1080"
+            height="1440"
+            loading="lazy"
+          />
+          <figcaption>
+            Shown with a placeholder brand. Samples ship unbranded.
+          </figcaption>
+        </figure>
+
+        <div class="product-card">
+          <div class="product-card-header">
+            <span class="eyebrow">Evaluation Sample</span>
+            <h3>Mineral SPF 50 Cream</h3>
           </div>
-          <div class="spec-row">
-            <span class="spec-key">Formulation</span>
-            <span class="spec-val">The current production base</span>
+          <div class="product-card-body">
+            <div class="spec-row">
+              <span class="spec-key">Fill size</span>
+              <span class="spec-val">1 oz / 30 mL</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Formulation</span>
+              <span class="spec-val">The current production base</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Active</span>
+              <span class="spec-val">17.5% zinc oxide</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Documentation</span>
+              <span class="spec-val">Full INCI list and formulation spec sheet</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Follow-up</span>
+              <span class="spec-val">Direct contact for questions</span>
+            </div>
           </div>
-          <div class="spec-row">
-            <span class="spec-key">Active</span>
-            <span class="spec-val">17.5% zinc oxide</span>
+          <div class="product-card-footer">
+            Samples ship unbranded in a plain container. Packaging, labeling, and branding are configured separately during the inquiry process.
           </div>
-          <div class="spec-row">
-            <span class="spec-key">Documentation</span>
-            <span class="spec-val">Full INCI list and formulation spec sheet</span>
-          </div>
-          <div class="spec-row">
-            <span class="spec-key">Follow-up</span>
-            <span class="spec-val">Direct contact for questions</span>
-          </div>
-        </div>
-        <div class="product-card-footer">
-          Samples ship unbranded in a plain container. Packaging, labeling, and branding are configured separately during the inquiry process.
         </div>
       </div>
     </div>
